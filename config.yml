@@ -1,0 +1,6 @@
+# Set a long random token (at least 24 characters) before exposing the API.
+api:
+  bind: 127.0.0.1
+  port: 8765
+  token: CHANGE_THIS_LONG_RANDOM_TOKEN
+  cors-origin: https://fearsteal.fun

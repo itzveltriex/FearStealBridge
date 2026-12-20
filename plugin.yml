@@ -1,0 +1,15 @@
+name: FearStealBridge
+version: 1.0.1
+main: dev.fearsteal.bridge.FearStealBridge
+api-version: '1.21'
+author: FearSteal
+website: https://fearsteal.fun
+description: Secure player and server data API bridge for the FearSteal website.
+commands:
+  fsbridge:
+    description: FearSteal Bridge administration commands
+    usage: /fsbridge help
+permissions:
+  fearstealbridge.admin:
+    description: Allows managing FearSteal Bridge player statistics
+    default: op
